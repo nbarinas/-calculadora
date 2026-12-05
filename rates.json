@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:25:38Z",
+  "updatedAt": "2026-12-05T12:28:42Z",
   "failed": [],
   "rates": {
     "trm": {
@@ -15,16 +15,16 @@
       "stale": false
     },
     "binance": {
-      "value": 1098.0,
+      "value": 1097.75,
       "asOf": null,
       "source": "p2p.binance.com",
-      "sellMedian": 1098.0,
-      "buyMedian": 1102.4325,
+      "sellMedian": 1097.75,
+      "buyMedian": 1099.9835,
       "samples": {
-        "sell": 19,
+        "sell": 18,
         "buy": 18
       },
-      "roundTripPct": 0.4037,
+      "roundTripPct": 0.2035,
       "stale": false
     },
     "eur_bcv": {
