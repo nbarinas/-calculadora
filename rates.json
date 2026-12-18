@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:46:42Z",
+  "updatedAt": "2026-12-18T04:28:54Z",
   "failed": [],
   "rates": {
     "trm": {
@@ -9,33 +9,33 @@
       "stale": false
     },
     "bcv": {
-      "value": 939.9151,
-      "asOf": "2026-12-17T00:00:00-04:00",
+      "value": 940.7704,
+      "asOf": "2026-12-18T00:00:00-04:00",
       "source": "ve.dolarapi.com",
       "stale": false
     },
     "binance": {
-      "value": 1068.065,
+      "value": 1073.55,
       "asOf": null,
       "source": "p2p.binance.com",
-      "sellMedian": 1068.065,
-      "buyMedian": 1071.614,
+      "sellMedian": 1073.55,
+      "buyMedian": 1079.9985,
       "samples": {
         "sell": 20,
         "buy": 20
       },
-      "roundTripPct": 0.3323,
+      "roundTripPct": 0.6007,
       "stale": false
     },
     "eur_bcv": {
-      "value": 1005.04181727,
-      "asOf": "2026-12-17T00:00:00-04:00",
+      "value": 1006.78425896,
+      "asOf": "2026-12-18T00:00:00-04:00",
       "source": "ve.dolarapi.com",
       "stale": false
     },
     "eur_paralelo": {
-      "value": 1146.153795,
-      "asOf": "2026-12-17T21:58:56.917Z",
+      "value": 1152.914367,
+      "asOf": "2026-12-18T04:04:22.480Z",
       "source": "ve.dolarapi.com",
       "stale": false
     }
