@@ -1,15 +1,12 @@
 {
-  "updatedAt": "2026-12-19T23:18:23Z",
-  "failed": [
-    "trm"
-  ],
+  "updatedAt": "2026-12-20T02:10:30Z",
+  "failed": [],
   "rates": {
     "trm": {
       "value": 3445.69,
       "asOf": "2026-12-19T00:00:00.000",
       "source": "datos.gov.co",
-      "stale": true,
-      "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+      "stale": false
     },
     "bcv": {
       "value": 940.7704,
@@ -18,16 +15,16 @@
       "stale": false
     },
     "binance": {
-      "value": 1097.0,
+      "value": 1096.4,
       "asOf": null,
       "source": "p2p.binance.com",
-      "sellMedian": 1097.0,
-      "buyMedian": 1099.4,
+      "sellMedian": 1096.4,
+      "buyMedian": 1100.0,
       "samples": {
         "sell": 19,
-        "buy": 15
+        "buy": 20
       },
-      "roundTripPct": 0.2188,
+      "roundTripPct": 0.3283,
       "stale": false
     },
     "eur_bcv": {
